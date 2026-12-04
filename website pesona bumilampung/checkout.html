@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Halaman checkout dan pembayaran online resmi via Midtrans Snap (QRIS, Virtual Account Bank, dan E-Wallet).">
+  <title>Checkout & Pembayaran — Pesona Bumi Lampung</title>
+  <link rel="icon" type="image/png" href="images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="checkout">
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="nav-brand">
+        <img src="images/logo.png" alt="Logo Pesona Bumi Lampung">
+        <div class="nav-brand-text">
+          <span class="nav-brand-title">Pesona Bumi Lampung</span>
+          <span class="nav-brand-sub">Sai Bumi Ruwa Jurai</span>
+        </div>
+      </a>
+      <nav id="navMenu" class="nav-menu">
+        <a href="index.html" class="nav-link">Beranda</a>
+        <a href="destinasi.html" class="nav-link">Destinasi</a>
+        <a href="pemesanan.html" class="nav-link">Pemesanan</a>
+        <a href="riwayat.html" class="nav-link">Riwayat Tiket</a>
+      </nav>
+      <div class="nav-actions">
+        <button id="themeToggle" type="button" class="icon-btn" title="Ubah Tema"></button>
+        <button id="navToggle" type="button" class="icon-btn nav-toggle" aria-label="Buka Menu" aria-expanded="false">
+          <i data-lucide="menu" style="width:20px;height:20px;"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="index.html">Beranda</a>
+        <span>/</span>
+        <a href="pemesanan.html">Pemesanan</a>
+        <span>/</span>
+        <span>Checkout Pembayaran</span>
+      </nav>
+      <h1 class="page-hero-title">Checkout & Metode Pembayaran</h1>
+      <p class="page-hero-sub">
+        Nominal transaksi divalidasi langsung oleh server dan diproses aman melalui Payment Gateway resmi Midtrans Snap.
+      </p>
+    </div>
+  </section>
+  <div class="tapis-divider"></div>
+
+  <section class="section">
+    <div class="container">
+      <div class="booking-layout">
+        <div class="panel">
+          <h2 style="font-family:var(--font-display);margin-bottom:14px;">Pilih Metode Pembayaran</h2>
+          <p style="color:var(--text-muted);font-size:0.9rem;margin-bottom:18px;">
+            Seluruh kanal pembayaran resmi berikut didukung melalui Midtrans Snap Checkout (Sandbox / Production):
+          </p>
+
+          <div class="payment-methods-grid">
+            <div class="payment-option selected" data-method="qris">
+              <strong>QRIS</strong>
+              <small style="color:var(--text-muted);">Scan semua e-wallet & m-banking</small>
+            </div>
+            <div class="payment-option" data-method="bca_va">
+              <strong>Transfer / VA BCA</strong>
+              <small style="color:var(--text-muted);">BCA Virtual Account otomatis</small>
+            </div>
+            <div class="payment-option" data-method="bri_va">
+              <strong>Transfer / VA BRI</strong>
+              <small style="color:var(--text-muted);">BRIVA verifikasi instan</small>
+            </div>
+            <div class="payment-option" data-method="bni_va">
+              <strong>Transfer / VA BNI</strong>
+              <small style="color:var(--text-muted);">BNI Virtual Account</small>
+            </div>
+            <div class="payment-option" data-method="mandiri_echannel">
+              <strong>Transfer / VA Mandiri</strong>
+              <small style="color:var(--text-muted);">Mandiri Bill Payment</small>
+            </div>
+            <div class="payment-option" data-method="gopay">
+              <strong>GoPay</strong>
+              <small style="color:var(--text-muted);">Pembayaran instan via GoPay</small>
+            </div>
+            <div class="payment-option" data-method="dana">
+              <strong>DANA</strong>
+              <small style="color:var(--text-muted);">Dompet digital DANA</small>
+            </div>
+            <div class="payment-option" data-method="ovo">
+              <strong>OVO</strong>
+              <small style="color:var(--text-muted);">Dompet digital OVO</small>
+            </div>
+          </div>
+
+          <div class="alert alert-info" style="margin-top:20px;">
+            <i data-lucide="shield-check" style="width:20px;height:20px;flex-shrink:0;"></i>
+            <div>
+              <strong>Keamanan Terjamin:</strong> Sistem tidak pernah menyimpan nomor kartu atau PIN Anda. Status pembayaran hanya berubah menjadi <em>Paid</em> setelah verifikasi signature webhook resmi dari payment gateway.
+            </div>
+          </div>
+
+          <div id="paymentResultBox" style="margin-top:16px;"></div>
+
+          <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:18px;">
+            <a href="pemesanan.html" class="btn btn-outline">← Ubah Pesanan</a>
+            <button id="confirmPaymentBtn" type="button" class="btn btn-primary btn-lg" style="flex:1;">
+              Konfirmasi & Bayar Sekarang
+            </button>
+          </div>
+        </div>
+
+        <aside class="panel sticky-summary">
+          <h2 style="font-family:var(--font-display);font-size:1.45rem;margin-bottom:14px;">Ringkasan Pesanan</h2>
+          <div id="checkoutSummary"></div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <div class="tapis-divider"></div>
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <span>© 2026 Pesona Bumi Lampung.</span>
+        <span>Pembayaran aman terenkripsi via Midtrans Snap</span>
+      </div>
+    </div>
+  </footer>
+
+  <button id="backToTop" type="button" class="back-to-top" aria-label="Kembali ke atas">
+    <i data-lucide="arrow-up" style="width:20px;height:20px;"></i>
+  </button>
+
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="js/data.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

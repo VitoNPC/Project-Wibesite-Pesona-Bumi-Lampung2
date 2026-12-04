@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Tiket Digital (E-Ticket) resmi Pesona Bumi Lampung lengkap dengan QR Code verifikasi dan fitur unduh PDF.">
+  <title>E-Ticket Digital — Pesona Bumi Lampung</title>
+  <link rel="icon" type="image/png" href="images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="tiket">
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="nav-brand">
+        <img src="images/logo.png" alt="Logo Pesona Bumi Lampung">
+        <div class="nav-brand-text">
+          <span class="nav-brand-title">Pesona Bumi Lampung</span>
+          <span class="nav-brand-sub">Sai Bumi Ruwa Jurai</span>
+        </div>
+      </a>
+      <nav id="navMenu" class="nav-menu">
+        <a href="index.html" class="nav-link">Beranda</a>
+        <a href="destinasi.html" class="nav-link">Destinasi</a>
+        <a href="pemesanan.html" class="nav-link">Pesan Tiket</a>
+        <a href="riwayat.html" class="nav-link">Riwayat Pemesanan</a>
+      </nav>
+      <div class="nav-actions">
+        <button id="themeToggle" type="button" class="icon-btn" title="Ubah Tema"></button>
+        <button id="navToggle" type="button" class="icon-btn nav-toggle" aria-label="Buka Menu" aria-expanded="false">
+          <i data-lucide="menu" style="width:20px;height:20px;"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="index.html">Beranda</a>
+        <span>/</span>
+        <a href="riwayat.html">Riwayat</a>
+        <span>/</span>
+        <span>E-Ticket Digital</span>
+      </nav>
+      <h1 class="page-hero-title">Tiket Digital (E-Ticket)</h1>
+      <p class="page-hero-sub">Tunjukkan kode booking dan QR Code tiket ini di loket masuk destinasi wisata tujuan Anda.</p>
+    </div>
+  </section>
+  <div class="tapis-divider"></div>
+
+  <section class="section">
+    <div id="ticketContainer" class="container">
+      <div class="panel">Memuat E-Ticket...</div>
+    </div>
+  </section>
+
+  <div class="tapis-divider"></div>
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <span>© 2026 Pesona Bumi Lampung.</span>
+        <span>Selamat menikmati liburan di Bumi Lampung!</span>
+      </div>
+    </div>
+  </footer>
+
+  <button id="backToTop" type="button" class="back-to-top" aria-label="Kembali ke atas">
+    <i data-lucide="arrow-up" style="width:20px;height:20px;"></i>
+  </button>
+
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

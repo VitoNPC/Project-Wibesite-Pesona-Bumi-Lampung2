@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Riwayat pemesanan tiket wisata Pesona Bumi Lampung, cek status pembayaran real-time, dan unduh E-Ticket.">
+  <title>Riwayat Pemesanan — Pesona Bumi Lampung</title>
+  <link rel="icon" type="image/png" href="images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="riwayat">
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="nav-brand">
+        <img src="images/logo.png" alt="Logo Pesona Bumi Lampung">
+        <div class="nav-brand-text">
+          <span class="nav-brand-title">Pesona Bumi Lampung</span>
+          <span class="nav-brand-sub">Sai Bumi Ruwa Jurai</span>
+        </div>
+      </a>
+      <nav id="navMenu" class="nav-menu">
+        <a href="index.html" class="nav-link">Beranda</a>
+        <a href="destinasi.html" class="nav-link">Destinasi</a>
+        <a href="budaya.html" class="nav-link">Budaya</a>
+        <a href="kuliner.html" class="nav-link">Kuliner</a>
+        <a href="pemesanan.html" class="nav-link">Pesan Tiket</a>
+        <a href="riwayat.html" class="nav-link active">Riwayat Tiket</a>
+      </nav>
+      <div class="nav-actions">
+        <button id="themeToggle" type="button" class="icon-btn" title="Ubah Tema"></button>
+        <a href="pemesanan.html" class="icon-btn" title="Keranjang Pemesanan">
+          <i data-lucide="shopping-bag" style="width:19px;height:19px;"></i>
+          <span id="cartBadge" class="cart-badge empty">0</span>
+        </a>
+        <button id="navToggle" type="button" class="icon-btn nav-toggle" aria-label="Buka Menu" aria-expanded="false">
+          <i data-lucide="menu" style="width:20px;height:20px;"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="index.html">Beranda</a>
+        <span>/</span>
+        <span>Riwayat Pemesanan</span>
+      </nav>
+      <h1 class="page-hero-title">Riwayat Pemesanan & Cek Status</h1>
+      <p class="page-hero-sub">Masukkan kode booking (misal: PBL-...) atau alamat email pemesan untuk melihat status pembayaran dan mengunduh E-Ticket.</p>
+    </div>
+  </section>
+  <div class="tapis-divider"></div>
+
+  <section class="section">
+    <div class="container" style="max-width:900px;">
+      <form id="historySearchForm" class="panel" style="margin-bottom:24px;display:flex;gap:12px;flex-wrap:wrap;">
+        <input id="historyQuery" type="text" class="form-control" style="flex:1;min-width:240px;"
+               placeholder="Masukkan Kode Booking atau Email Pemesan..." required>
+        <button type="submit" class="btn btn-primary">Cari Transaksi</button>
+      </form>
+
+      <div id="historyResults">
+        <div class="panel" style="text-align:center;color:var(--text-muted);">
+          Silakan masukkan kode booking atau email pemesan untuk menampilkan riwayat transaksi.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="tapis-divider"></div>
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <span>© 2026 Pesona Bumi Lampung.</span>
+        <span><a href="admin.html" style="color:var(--gold-bright);">Portal Pengelola / Admin →</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <button id="backToTop" type="button" class="back-to-top" aria-label="Kembali ke atas">
+    <i data-lucide="arrow-up" style="width:20px;height:20px;"></i>
+  </button>
+
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="js/data.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

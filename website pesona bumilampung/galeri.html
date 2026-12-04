@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Galeri foto modern Pesona Bumi Lampung dengan kategori wisata, budaya, kuliner, dan alam serta tampilan lightbox interaktif.">
+  <title>Galeri Foto — Pesona Bumi Lampung</title>
+  <link rel="icon" type="image/png" href="images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="galeri">
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="nav-brand">
+        <img src="images/logo.png" alt="Logo Pesona Bumi Lampung">
+        <div class="nav-brand-text">
+          <span class="nav-brand-title">Pesona Bumi Lampung</span>
+          <span class="nav-brand-sub">Sai Bumi Ruwa Jurai</span>
+        </div>
+      </a>
+      <nav id="navMenu" class="nav-menu">
+        <a href="index.html" class="nav-link">Beranda</a>
+        <a href="destinasi.html" class="nav-link">Destinasi</a>
+        <a href="budaya.html" class="nav-link">Budaya</a>
+        <a href="kuliner.html" class="nav-link">Kuliner</a>
+        <a href="galeri.html" class="nav-link active">Galeri</a>
+        <a href="tentang.html" class="nav-link">Tentang Kami</a>
+        <a href="kontak.html" class="nav-link">Kontak</a>
+      </nav>
+      <div class="nav-actions">
+        <button id="themeToggle" type="button" class="icon-btn" title="Ubah Tema"></button>
+        <a href="pemesanan.html" class="icon-btn" title="Keranjang Pemesanan">
+          <i data-lucide="shopping-bag" style="width:19px;height:19px;"></i>
+          <span id="cartBadge" class="cart-badge empty">0</span>
+        </a>
+        <a href="pemesanan.html" class="nav-cta">
+          <i data-lucide="ticket" style="width:16px;height:16px;"></i>
+          <span>Pesan Tiket</span>
+        </a>
+        <button id="navToggle" type="button" class="icon-btn nav-toggle" aria-label="Buka Menu" aria-expanded="false">
+          <i data-lucide="menu" style="width:20px;height:20px;"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="index.html">Beranda</a>
+        <span>/</span>
+        <span>Galeri Foto</span>
+      </nav>
+      <h1 class="page-hero-title">Galeri Pesona Bumi Lampung</h1>
+      <p class="page-hero-sub">
+        Klik foto mana saja untuk melihat tampilan layar penuh (Lightbox). Filter berdasarkan kategori wisata, budaya, kuliner, dan alam.
+      </p>
+    </div>
+  </section>
+  <div class="tapis-divider"></div>
+
+  <section class="section">
+    <div class="container">
+      <div id="galleryChips" class="filter-chips" style="justify-content:center;margin-bottom:32px;">
+        <button type="button" class="filter-chip active" data-category="Semua">Semua Foto</button>
+        <button type="button" class="filter-chip" data-category="Wisata">Wisata</button>
+        <button type="button" class="filter-chip" data-category="Alam">Alam</button>
+        <button type="button" class="filter-chip" data-category="Budaya">Budaya</button>
+        <button type="button" class="filter-chip" data-category="Kuliner">Kuliner</button>
+      </div>
+
+      <div id="galleryGrid" class="gallery-grid"></div>
+    </div>
+  </section>
+
+  <!-- Lightbox Modal -->
+  <div id="galleryLightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Pratinjau Foto Galeri">
+    <button id="lightboxClose" type="button" class="lightbox-close" aria-label="Tutup">
+      <i data-lucide="x" style="width:22px;height:22px;"></i>
+    </button>
+    <button id="lightboxPrev" type="button" class="lightbox-prev" aria-label="Foto Sebelumnya">
+      <i data-lucide="chevron-left" style="width:22px;height:22px;"></i>
+    </button>
+    <div class="lightbox-inner">
+      <img id="lightboxImg" src="" alt="Foto Galeri">
+      <div class="lightbox-info">
+        <h3 id="lightboxTitle" style="font-family:var(--font-display);"></h3>
+        <p id="lightboxMeta" style="color:var(--gold-bright);font-size:0.9rem;"></p>
+      </div>
+    </div>
+    <button id="lightboxNext" type="button" class="lightbox-next" aria-label="Foto Berikutnya">
+      <i data-lucide="chevron-right" style="width:22px;height:22px;"></i>
+    </button>
+  </div>
+
+  <div class="tapis-divider"></div>
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <span>© 2026 Pesona Bumi Lampung.</span>
+        <span><a href="destinasi.html" style="color:var(--gold-bright);">Jelajahi Destinasi Wisata →</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <button id="backToTop" type="button" class="back-to-top" aria-label="Kembali ke atas">
+    <i data-lucide="arrow-up" style="width:20px;height:20px;"></i>
+  </button>
+
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="js/data.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

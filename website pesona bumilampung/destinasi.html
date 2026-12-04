@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Daftar destinasi wisata unggulan Provinsi Lampung: Pantai Tanjung Setia, Pulau Pahawang, Teluk Kiluan, Way Kambas, Gunung Anak Krakatau, dan lainnya.">
+  <title>Destinasi Wisata — Pesona Bumi Lampung</title>
+  <link rel="icon" type="image/png" href="images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="destinasi">
+  <div id="preloader" class="preloader" aria-hidden="true">
+    <svg class="preloader-siger" viewBox="0 0 120 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M12 62L24 34L38 46L50 22L60 12L70 22L82 46L96 34L108 62L88 68L60 72L32 68L12 62Z" fill="#D4AF37" stroke="#F7E594" stroke-width="2.5"/>
+    </svg>
+    <span class="preloader-text">Destinasi Lampung</span>
+  </div>
+
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="nav-brand">
+        <img src="images/logo.png" alt="Logo Pesona Bumi Lampung">
+        <div class="nav-brand-text">
+          <span class="nav-brand-title">Pesona Bumi Lampung</span>
+          <span class="nav-brand-sub">Sai Bumi Ruwa Jurai</span>
+        </div>
+      </a>
+      <nav id="navMenu" class="nav-menu" aria-label="Navigasi Utama">
+        <a href="index.html" class="nav-link">Beranda</a>
+        <a href="destinasi.html" class="nav-link active">Destinasi</a>
+        <a href="budaya.html" class="nav-link">Budaya</a>
+        <a href="kuliner.html" class="nav-link">Kuliner</a>
+        <a href="galeri.html" class="nav-link">Galeri</a>
+        <a href="tentang.html" class="nav-link">Tentang Kami</a>
+        <a href="kontak.html" class="nav-link">Kontak</a>
+      </nav>
+      <div class="nav-actions">
+        <button id="themeToggle" type="button" class="icon-btn" title="Ubah Tema"></button>
+        <a href="pemesanan.html" class="icon-btn" title="Keranjang Pemesanan">
+          <i data-lucide="shopping-bag" style="width:19px;height:19px;"></i>
+          <span id="cartBadge" class="cart-badge empty">0</span>
+        </a>
+        <a href="pemesanan.html" class="nav-cta">
+          <i data-lucide="ticket" style="width:16px;height:16px;"></i>
+          <span>Pesan Tiket</span>
+        </a>
+        <button id="navToggle" type="button" class="icon-btn nav-toggle" aria-label="Buka Menu" aria-expanded="false">
+          <i data-lucide="menu" style="width:20px;height:20px;"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="index.html">Beranda</a>
+        <span>/</span>
+        <span>Destinasi Wisata</span>
+      </nav>
+      <h1 class="page-hero-title">Destinasi Wisata Provinsi Lampung</h1>
+      <p class="page-hero-sub">
+        Cari dan filter beragam destinasi pantai, pulau tropis, kawasan konservasi alam, pegunungan vulkanik, air terjun, dan wisata keluarga di Bumi Lampung.
+      </p>
+    </div>
+  </section>
+  <div class="tapis-divider"></div>
+
+  <section class="section">
+    <div class="container">
+      <div class="toolbar">
+        <div class="search-box">
+          <i data-lucide="search" style="width:19px;height:19px;"></i>
+          <input id="destSearch" type="search" class="search-input" placeholder="Cari nama destinasi, kabupaten, atau daya tarik (contoh: Pahawang, Krakatau, Tanggamus)...">
+        </div>
+        <div id="categoryChips" class="filter-chips">
+          <button type="button" class="filter-chip active" data-category="Semua">Semua Kategori</button>
+          <button type="button" class="filter-chip" data-category="Pantai">Wisata Pantai</button>
+          <button type="button" class="filter-chip" data-category="Alam">Wisata Alam</button>
+          <button type="button" class="filter-chip" data-category="Pegunungan">Wisata Pegunungan</button>
+          <button type="button" class="filter-chip" data-category="Air Terjun">Wisata Air Terjun</button>
+          <button type="button" class="filter-chip" data-category="Pulau">Wisata Pulau</button>
+          <button type="button" class="filter-chip" data-category="Sejarah">Wisata Sejarah & Keluarga</button>
+        </div>
+        <div id="destCount" style="font-size:0.86rem;color:var(--text-muted);font-weight:600;"></div>
+      </div>
+
+      <div id="destinationsGrid" class="grid-3"></div>
+    </div>
+  </section>
+
+  <div class="tapis-divider"></div>
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <strong style="color:#fff;font-family:var(--font-display);font-size:1.15rem;">Pesona Bumi Lampung</strong>
+          <p style="font-size:0.9rem;color:rgba(255,255,255,0.72);margin-top:10px;">Jelajahi Keindahan Alam, Budaya, dan Pesona Lampung.</p>
+        </div>
+        <div>
+          <h4>Jelajah Portal</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="destinasi.html">Destinasi Wisata</a></li>
+            <li><a href="budaya.html">Budaya & Tradisi</a></li>
+            <li><a href="kuliner.html">Kuliner Khas</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Layanan Tiket</h4>
+          <ul class="footer-links">
+            <li><a href="pemesanan.html">Pesan Tiket</a></li>
+            <li><a href="riwayat.html">Riwayat Pemesanan</a></li>
+            <li><a href="tiket.html">E-Ticket</a></li>
+            <li><a href="admin.html">Dashboard Admin</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Kontak</h4>
+          <ul class="footer-links">
+            <li>Bandar Lampung, Provinsi Lampung</li>
+            <li>halo@pesonabumilampung.id</li>
+            <li><a href="kontak.html">Kirim Pesan</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Pesona Bumi Lampung.</span>
+        <span>Portal Pariwisata Provinsi Lampung</span>
+      </div>
+    </div>
+  </footer>
+
+  <button id="backToTop" type="button" class="back-to-top" aria-label="Kembali ke atas">
+    <i data-lucide="arrow-up" style="width:20px;height:20px;"></i>
+  </button>
+
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="js/data.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

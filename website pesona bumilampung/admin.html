@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Dashboard Administrator Pesona Bumi Lampung untuk mengelola transaksi tiket, destinasi, harga, paket wisata, dan laporan.">
+  <title>Dashboard Admin — Pesona Bumi Lampung</title>
+  <link rel="icon" type="image/png" href="images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="admin">
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="nav-brand">
+        <img src="images/logo.png" alt="Logo Pesona Bumi Lampung">
+        <div class="nav-brand-text">
+          <span class="nav-brand-title">Pesona Bumi Lampung</span>
+          <span class="nav-brand-sub">Administrator Portal</span>
+        </div>
+      </a>
+      <nav id="navMenu" class="nav-menu">
+        <a href="index.html" class="nav-link">Beranda</a>
+        <a href="destinasi.html" class="nav-link">Destinasi</a>
+        <a href="pemesanan.html" class="nav-link">Pemesanan</a>
+        <a href="riwayat.html" class="nav-link">Riwayat</a>
+      </nav>
+      <div class="nav-actions">
+        <button id="themeToggle" type="button" class="icon-btn" title="Ubah Tema"></button>
+        <button id="navToggle" type="button" class="icon-btn nav-toggle" aria-label="Buka Menu" aria-expanded="false">
+          <i data-lucide="menu" style="width:20px;height:20px;"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="index.html">Beranda</a>
+        <span>/</span>
+        <span>Dashboard Admin</span>
+      </nav>
+      <h1 class="page-hero-title">Dashboard Administrator</h1>
+      <p class="page-hero-sub">Kelola transaksi pemesanan, pendapatan, harga tiket destinasi, paket wisata, dan ekspor laporan transaksi.</p>
+    </div>
+  </section>
+  <div class="tapis-divider"></div>
+
+  <section class="section">
+    <div class="container">
+      <!-- Login Form -->
+      <div id="adminLoginPanel" class="panel" style="max-width:460px;margin:0 auto;">
+        <h2 style="font-family:var(--font-display);margin-bottom:8px;">Login Administrator</h2>
+        <p style="color:var(--text-muted);font-size:0.9rem;margin-bottom:18px;">
+          Masuk menggunakan akun admin yang terdaftar di server (lihat <code>.env</code> untuk kredensial awal).
+        </p>
+        <form id="adminLoginForm">
+          <div class="form-group" style="margin-bottom:14px;">
+            <label class="form-label" for="adminUser">Username</label>
+            <input id="adminUser" type="text" class="form-control" placeholder="admin" required>
+          </div>
+          <div class="form-group" style="margin-bottom:18px;">
+            <label class="form-label" for="adminPass">Password</label>
+            <input id="adminPass" type="password" class="form-control" placeholder="••••••••" required>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%;">Masuk Dashboard</button>
+        </form>
+      </div>
+
+      <!-- Dashboard Content -->
+      <div id="adminDashboardPanel" style="display:none;">
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;margin-bottom:24px;">
+          <h2 style="font-family:var(--font-display);">Ringkasan Operasional</h2>
+          <div style="display:flex;gap:10px;flex-wrap:wrap;">
+            <button id="exportCsvBtn" type="button" class="btn btn-emerald btn-sm">Unduh Laporan CSV</button>
+            <button id="adminLogoutBtn" type="button" class="btn btn-outline btn-sm">Keluar</button>
+          </div>
+        </div>
+
+        <div class="grid-4" style="margin-bottom:28px;">
+          <div class="kpi-card">
+            <span style="font-size:0.84rem;color:var(--text-muted);">Total Transaksi</span>
+            <div id="kpiTransactions" class="kpi-value">0</div>
+          </div>
+          <div class="kpi-card">
+            <span style="font-size:0.84rem;color:var(--text-muted);">Total Pendapatan (Paid)</span>
+            <div id="kpiRevenue" class="kpi-value">Rp 0</div>
+          </div>
+          <div class="kpi-card">
+            <span style="font-size:0.84rem;color:var(--text-muted);">Tiket Terjual</span>
+            <div id="kpiTickets" class="kpi-value">0</div>
+          </div>
+          <div class="kpi-card">
+            <span style="font-size:0.84rem;color:var(--text-muted);">Transaksi Pending</span>
+            <div id="kpiPending" class="kpi-value">0</div>
+          </div>
+        </div>
+
+        <div class="panel" style="margin-bottom:28px;">
+          <h3 style="font-family:var(--font-display);margin-bottom:14px;">Daftar Pemesanan Pelanggan</h3>
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Kode Booking / Metode</th>
+                  <th>Pelanggan</th>
+                  <th>Tgl Kunjungan</th>
+                  <th>Tiket</th>
+                  <th>Total</th>
+                  <th>Status</th>
+                  <th>Ubah Status</th>
+                </tr>
+              </thead>
+              <tbody id="adminBookingsBody"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <div class="panel">
+            <h3 style="font-family:var(--font-display);margin-bottom:14px;">Kelola Harga Tiket Destinasi</h3>
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Destinasi</th>
+                    <th>Dewasa (Rp)</th>
+                    <th>Anak (Rp)</th>
+                    <th>Aksi</th>
+                  </tr>
+                </thead>
+                <tbody id="adminDestBody"></tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="panel">
+            <h3 style="font-family:var(--font-display);margin-bottom:14px;">Tambah Paket Wisata Baru</h3>
+            <form id="adminPackageForm" style="display:flex;flex-direction:column;gap:12px;">
+              <div class="form-group">
+                <label class="form-label" for="pkgDestId">Destinasi</label>
+                <select id="pkgDestId" class="form-control" required></select>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="pkgName">Nama Paket Wisata</label>
+                <input id="pkgName" type="text" class="form-control" placeholder="Contoh: Paket Sunrise & Snorkeling" required>
+              </div>
+              <div class="form-grid">
+                <div class="form-group">
+                  <label class="form-label" for="pkgDuration">Durasi</label>
+                  <input id="pkgDuration" type="text" class="form-control" placeholder="1 Hari (08.00 - 16.00)" required>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="pkgPrice">Harga / Orang (Rp)</label>
+                  <input id="pkgPrice" type="number" min="10000" class="form-control" placeholder="250000" required>
+                </div>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="pkgDesc">Deskripsi Singkat</label>
+                <textarea id="pkgDesc" rows="2" class="form-control" required></textarea>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="pkgIncludes">Fasilitas Termasuk (pisahkan koma)</label>
+                <input id="pkgIncludes" type="text" class="form-control" placeholder="Tiket masuk, Kapal PP, Makan siang" required>
+              </div>
+              <button type="submit" class="btn btn-primary">Simpan Paket Wisata</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="tapis-divider"></div>
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <span>© 2026 Pesona Bumi Lampung — Admin Console.</span>
+        <span>Dilindungi autentikasi JWT</span>
+      </div>
+    </div>
+  </footer>
+
+  <button id="backToTop" type="button" class="back-to-top" aria-label="Kembali ke atas">
+    <i data-lucide="arrow-up" style="width:20px;height:20px;"></i>
+  </button>
+
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="js/data.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

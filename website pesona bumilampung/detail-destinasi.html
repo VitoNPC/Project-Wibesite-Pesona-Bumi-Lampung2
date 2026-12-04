@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Informasi lengkap destinasi wisata Lampung: daya tarik, aktivitas, fasilitas, tips berkunjung, galeri foto, peta lokasi, dan pemesanan tiket.">
+  <title>Detail Destinasi — Pesona Bumi Lampung</title>
+  <link rel="icon" type="image/png" href="images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="detail">
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="nav-brand">
+        <img src="images/logo.png" alt="Logo Pesona Bumi Lampung">
+        <div class="nav-brand-text">
+          <span class="nav-brand-title">Pesona Bumi Lampung</span>
+          <span class="nav-brand-sub">Sai Bumi Ruwa Jurai</span>
+        </div>
+      </a>
+      <nav id="navMenu" class="nav-menu">
+        <a href="index.html" class="nav-link">Beranda</a>
+        <a href="destinasi.html" class="nav-link active">Destinasi</a>
+        <a href="budaya.html" class="nav-link">Budaya</a>
+        <a href="kuliner.html" class="nav-link">Kuliner</a>
+        <a href="galeri.html" class="nav-link">Galeri</a>
+        <a href="tentang.html" class="nav-link">Tentang Kami</a>
+        <a href="kontak.html" class="nav-link">Kontak</a>
+      </nav>
+      <div class="nav-actions">
+        <button id="themeToggle" type="button" class="icon-btn" title="Ubah Tema"></button>
+        <a href="pemesanan.html" class="icon-btn" title="Keranjang Pemesanan">
+          <i data-lucide="shopping-bag" style="width:19px;height:19px;"></i>
+          <span id="cartBadge" class="cart-badge empty">0</span>
+        </a>
+        <a href="pemesanan.html" class="nav-cta">
+          <i data-lucide="ticket" style="width:16px;height:16px;"></i>
+          <span>Pesan Tiket</span>
+        </a>
+        <button id="navToggle" type="button" class="icon-btn nav-toggle" aria-label="Buka Menu" aria-expanded="false">
+          <i data-lucide="menu" style="width:20px;height:20px;"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="index.html">Beranda</a>
+        <span>/</span>
+        <a href="destinasi.html">Destinasi</a>
+        <span>/</span>
+        <span id="breadcrumbTitle">Detail Destinasi</span>
+      </nav>
+      <h1 id="detailHeroTitle" class="page-hero-title">Memuat Destinasi...</h1>
+      <p id="detailHeroSub" class="page-hero-sub"></p>
+    </div>
+  </section>
+  <div class="tapis-divider"></div>
+
+  <section class="section">
+    <div id="detailContainer" class="container">
+      <div class="panel">Memuat informasi detail destinasi...</div>
+    </div>
+  </section>
+
+  <div class="tapis-divider"></div>
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <span>© 2026 Pesona Bumi Lampung.</span>
+        <span><a href="destinasi.html" style="color:var(--gold-bright);">← Kembali ke Semua Destinasi</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <button id="backToTop" type="button" class="back-to-top" aria-label="Kembali ke atas">
+    <i data-lucide="arrow-up" style="width:20px;height:20px;"></i>
+  </button>
+
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="js/data.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Pesona Bumi Lampung — Portal pariwisata resmi Provinsi Lampung. Jelajahi keindahan alam, budaya, kuliner, dan pemesanan tiket destinasi wisata Lampung.">
+  <title>Pesona Bumi Lampung — Jelajahi Keindahan Alam, Budaya, dan Pesona Lampung</title>
+  <link rel="icon" type="image/png" href="images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="home">
+  <!-- Preloader -->
+  <div id="preloader" class="preloader" aria-hidden="true">
+    <svg class="preloader-siger" viewBox="0 0 120 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M12 62L24 34L38 46L50 22L60 12L70 22L82 46L96 34L108 62L88 68L60 72L32 68L12 62Z" fill="#D4AF37" stroke="#F7E594" stroke-width="2.5"/>
+    </svg>
+    <span class="preloader-text">Pesona Bumi Lampung</span>
+  </div>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="nav-brand">
+        <img src="images/logo.png" alt="Logo Pesona Bumi Lampung">
+        <div class="nav-brand-text">
+          <span class="nav-brand-title">Pesona Bumi Lampung</span>
+          <span class="nav-brand-sub">Sai Bumi Ruwa Jurai</span>
+        </div>
+      </a>
+
+      <nav id="navMenu" class="nav-menu" aria-label="Navigasi Utama">
+        <a href="index.html" class="nav-link active">Beranda</a>
+        <a href="destinasi.html" class="nav-link">Destinasi</a>
+        <a href="budaya.html" class="nav-link">Budaya</a>
+        <a href="kuliner.html" class="nav-link">Kuliner</a>
+        <a href="galeri.html" class="nav-link">Galeri</a>
+        <a href="tentang.html" class="nav-link">Tentang Kami</a>
+        <a href="kontak.html" class="nav-link">Kontak</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="themeToggle" type="button" class="icon-btn" title="Ubah Tema"></button>
+        <a href="pemesanan.html" class="icon-btn" title="Keranjang Pemesanan" aria-label="Keranjang Pemesanan">
+          <i data-lucide="shopping-bag" style="width:19px;height:19px;"></i>
+          <span id="cartBadge" class="cart-badge empty">0</span>
+        </a>
+        <a href="pemesanan.html" class="nav-cta">
+          <i data-lucide="ticket" style="width:16px;height:16px;"></i>
+          <span>Pesan Tiket</span>
+        </a>
+        <button id="navToggle" type="button" class="icon-btn nav-toggle" aria-label="Buka Menu" aria-expanded="false">
+          <i data-lucide="menu" style="width:20px;height:20px;"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section dengan Carousel Panorama Lampung -->
+  <section class="hero">
+    <div class="hero-slides">
+      <div class="hero-slide active">
+        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Pahawang_Island,_Indonesia_(Unsplash).jpg?width=1600"
+             onerror="this.src='images/hero.jpg'" alt="Panorama Pulau Pahawang Lampung">
+      </div>
+      <div class="hero-slide">
+        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Batu_layar.jpg?width=1600"
+             onerror="this.src='images/hero.jpg'" alt="Pantai Gigi Hiu Lampung">
+      </div>
+      <div class="hero-slide">
+        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Gunung_Anak_Krakatau.jpg?width=1600"
+             onerror="this.src='images/hero.jpg'" alt="Gunung Anak Krakatau Selat Sunda">
+      </div>
+      <div class="hero-slide">
+        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Menara_Siger.jpg?width=1600"
+             onerror="this.src='images/hero.jpg'" alt="Menara Siger Gerbang Sumatera">
+      </div>
+    </div>
+    <div class="hero-overlay"></div>
+
+    <div class="container hero-content">
+      <div class="hero-pill">
+        <span>✨</span>
+        <span>Jelajahi Keindahan Alam, Budaya, dan Pesona Lampung</span>
+      </div>
+      <h1 class="hero-title">Selamat Datang di <span>Pesona Bumi Lampung</span></h1>
+      <p class="hero-desc">
+        Gerbang Selatan Pulau Sumatera yang memadukan keelokan pulau tropis Teluk Lampung, megahnya Gunung Anak Krakatau, konservasi Gajah Sumatera, keagungan Siger dan Kain Tapis, hingga cita rasa kuliner Seruit yang tak terlupakan.
+      </p>
+      <div class="hero-actions">
+        <a href="destinasi.html" class="btn btn-primary btn-lg">
+          <span>Jelajahi Destinasi</span>
+          <i data-lucide="compass" style="width:19px;height:19px;"></i>
+        </a>
+        <a href="tentang.html" class="btn btn-outline-light btn-lg">
+          <span>Pelajari Lebih Lanjut</span>
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div>
+          <span class="hero-stat-num">15+</span>
+          <span class="hero-stat-label">Kabupaten/Kota Berbudaya</span>
+        </div>
+        <div>
+          <span class="hero-stat-num">8+</span>
+          <span class="hero-stat-label">Destinasi Ikonik Pilihan</span>
+        </div>
+        <div>
+          <span class="hero-stat-num">E-Ticket</span>
+          <span class="hero-stat-label">Pemesanan Online Terintegrasi</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-controls">
+      <button id="heroPrev" type="button" class="hero-arrow" aria-label="Slide Sebelumnya">
+        <i data-lucide="chevron-left" style="width:18px;height:18px;"></i>
+      </button>
+      <button type="button" class="hero-dot active" aria-label="Slide 1"></button>
+      <button type="button" class="hero-dot" aria-label="Slide 2"></button>
+      <button type="button" class="hero-dot" aria-label="Slide 3"></button>
+      <button type="button" class="hero-dot" aria-label="Slide 4"></button>
+      <button id="heroNext" type="button" class="hero-arrow" aria-label="Slide Berikutnya">
+        <i data-lucide="chevron-right" style="width:18px;height:18px;"></i>
+      </button>
+    </div>
+  </section>
+
+  <div class="tapis-divider"></div>
+
+  <!-- Section Destinasi Wisata Unggulan -->
+  <section id="destinasi-unggulan" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-badge">Destinasi Unggulan</span>
+        <h2 class="section-title">Keajaiban Alam Sai Bumi Ruwa Jurai</h2>
+        <p class="section-subtitle">
+          Dari ombak kelas dunia di Tanjung Setia hingga habitat lumba-lumba di Teluk Kiluan, temukan surga liburan terbaik Anda di Provinsi Lampung.
+        </p>
+      </div>
+
+      <div id="homeDestinationsGrid" class="grid-3"></div>
+
+      <div style="text-align:center;margin-top:40px;">
+        <a href="destinasi.html" class="btn btn-emerald btn-lg">
+          <span>Lihat Semua Destinasi</span>
+          <i data-lucide="arrow-right" style="width:18px;height:18px;"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section Budaya & Tradisi Lampung -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-badge">Warisan Leluhur</span>
+        <h2 class="section-title">Budaya dan Tradisi Lampung</h2>
+        <p class="section-subtitle">
+          Menyelami kemegahan mahkota Siger, kehalusan sulaman benang emas Kain Tapis, filosofi Piil Pesenggiri, dan seni tari klasik Lampung.
+        </p>
+      </div>
+
+      <div id="homeCultureGrid" class="grid-4"></div>
+
+      <div style="text-align:center;margin-top:40px;">
+        <a href="budaya.html" class="btn btn-primary">
+          <span>Eksplorasi Budaya Lampung</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section Kuliner Khas Lampung -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-badge">Cita Rasa Nusantara</span>
+        <h2 class="section-title">Kuliner Khas Bumi Lampung</h2>
+        <p class="section-subtitle">
+          Nikmati kekayaan rempah dan tradisi makan bersama lewat Seruit, Tempoyak, Gulai Taboh, Engkak Ketan, hingga aroma Kopi Robusta Lampung.
+        </p>
+      </div>
+
+      <div id="homeCulinaryGrid" class="grid-4"></div>
+
+      <div style="text-align:center;margin-top:40px;">
+        <a href="kuliner.html" class="btn btn-emerald">
+          <span>Jelajahi Kuliner Khas</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section Galeri Foto -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-badge">Lensa Pariwisata</span>
+        <h2 class="section-title">Galeri Pesona Lampung</h2>
+        <p class="section-subtitle">
+          Potret terbaik keindahan bahari, hutan konservasi, warisan adat, dan sajian kuliner khas Lampung dalam satu bingkai.
+        </p>
+      </div>
+
+      <div id="homeGalleryGrid" class="gallery-grid"></div>
+
+      <div style="text-align:center;margin-top:40px;">
+        <a href="galeri.html" class="btn btn-outline">
+          <span>Buka Galeri Lengkap</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section Ajakan Menjelajahi Lampung -->
+  <section class="section">
+    <div class="container">
+      <div class="cta-banner reveal">
+        <span class="section-badge" style="background:rgba(212,175,55,0.2);color:var(--gold-bright);">Rencanakan Perjalanan Anda</span>
+        <h2 style="font-family:var(--font-display);font-size:clamp(1.8rem,3.5vw,2.7rem);margin-bottom:14px;">
+          Siap Menjelajahi Keajaiban Provinsi Lampung?
+        </h2>
+        <p style="max-width:650px;margin:0 auto 28px;color:rgba(255,255,255,0.88);">
+          Pesan tiket masuk destinasi dan paket wisata pilihan secara online dengan pembayaran QRIS, Virtual Account, serta E-Wallet yang aman dan dapatkan E-Ticket QR instan.
+        </p>
+        <div style="display:flex;justify-content:center;gap:14px;flex-wrap:wrap;">
+          <a href="pemesanan.html" class="btn btn-primary btn-lg">Pesan Tiket & Paket Wisata</a>
+          <a href="riwayat.html" class="btn btn-outline-light btn-lg">Cek Riwayat & E-Ticket</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="tapis-divider"></div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div style="display:flex;align-items:center;gap:12px;margin-bottom:14px;">
+            <img src="images/logo.png" alt="Logo Pesona Bumi Lampung" style="width:46px;height:46px;border-radius:50%;border:2px solid var(--gold-primary);">
+            <div>
+              <strong style="color:#fff;font-family:var(--font-display);font-size:1.15rem;">Pesona Bumi Lampung</strong>
+              <div style="font-size:0.75rem;color:var(--gold-bright);">Jelajahi Keindahan Alam, Budaya, dan Pesona Lampung</div>
+            </div>
+          </div>
+          <p style="font-size:0.9rem;color:rgba(255,255,255,0.72);">
+            Portal informasi wisata terpadu Provinsi Lampung yang memperkenalkan kekayaan bahari, konservasi alam, adat istiadat, kuliner lokal, dan pemesanan tiket resmi.
+          </p>
+          <div class="social-row">
+            <a href="https://instagram.com" target="_blank" rel="noopener" class="social-btn" aria-label="Instagram"><i data-lucide="instagram" style="width:17px;height:17px;"></i></a>
+            <a href="https://youtube.com" target="_blank" rel="noopener" class="social-btn" aria-label="YouTube"><i data-lucide="youtube" style="width:17px;height:17px;"></i></a>
+            <a href="https://facebook.com" target="_blank" rel="noopener" class="social-btn" aria-label="Facebook"><i data-lucide="facebook" style="width:17px;height:17px;"></i></a>
+          </div>
+        </div>
+
+        <div>
+          <h4>Jelajah Portal</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="destinasi.html">Destinasi Wisata</a></li>
+            <li><a href="budaya.html">Budaya & Tradisi</a></li>
+            <li><a href="kuliner.html">Kuliner Khas</a></li>
+            <li><a href="galeri.html">Galeri Foto</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Layanan & Tiket</h4>
+          <ul class="footer-links">
+            <li><a href="pemesanan.html">Pesan Tiket & Paket</a></li>
+            <li><a href="checkout.html">Checkout Pembayaran</a></li>
+            <li><a href="riwayat.html">Riwayat Pemesanan</a></li>
+            <li><a href="tiket.html">Unduh E-Ticket</a></li>
+            <li><a href="admin.html">Dashboard Admin</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Informasi & Kontak</h4>
+          <ul class="footer-links">
+            <li>Jl. Jenderal Sudirman No. 29, Enggal, Kota Bandar Lampung</li>
+            <li>Email: halo@pesonabumilampung.id</li>
+            <li>WhatsApp: +62 812-7200-2026</li>
+            <li><a href="tentang.html">Tentang Kami</a> • <a href="kontak.html">Hubungi Kami</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Pesona Bumi Lampung. Seluruh hak cipta dilindungi.</span>
+        <span>Dibangun dengan semangat Sai Bumi Ruwa Jurai.</span>
+      </div>
+    </div>
+  </footer>
+
+  <button id="backToTop" type="button" class="back-to-top" aria-label="Kembali ke atas">
+    <i data-lucide="arrow-up" style="width:20px;height:20px;"></i>
+  </button>
+
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="js/data.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
